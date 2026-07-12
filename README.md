@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there, I'm Nagalakshmi 👋
 
-<!--
-**nagalakshmidev/nagalakshmidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **CSE Student @ UCEK**
 
-Here are some ideas to get you started:
+💻 **Java | DSA | Python**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 **Aspiring Software Engineer**
+
+📚 Building projects and sharpening problem-solving skills.
+
+---
+
+## 🌱 Currently Learning
+
+- Java
+- Data Structures & Algorithms
+- Machine Learning
+
+---
+
+## 🛠️ Tech Stack
+
+- Java
+- Python
+- SQL
+- HTML
+- Git
+- GitHub
+
+---
+
+## 🎯 Current Goals
+
+- Solve LeetCode consistently
+- Master Data Structures & Algorithms
+- Build Machine Learning projects
+- Contribute regularly on GitHub
+- Secure a Software Engineering Internship
+
+---
+
+## 🌐 Connect with Me
+
+- 💼 LinkedIn: https://linkedin.com/in/nagalakshmi-d-67899a373
+- 💻 LeetCode: https://leetcode.com/u/kOEFMtngfC/
+
+---
+
+⭐ *Thanks for visiting my profile!*
